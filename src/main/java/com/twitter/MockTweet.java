@@ -12,7 +12,7 @@ public class MockTweet {
     public static void main(String[] args) {
         // 1. MongoDB bağlantısı
         MongoClient mongoClient = MongoClients.create(
-                "mongodb://admin:admin123@138.68.167.153:27017/twitterDB?authSource=admin"
+                "mongodb://admin:admin123@hostnum:27017/twitterDB?authSource=admin"
         );
 
         MongoDatabase twitterDB = mongoClient.getDatabase("twitterDB");
